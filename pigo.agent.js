@@ -11,6 +11,9 @@
 // `protocol = "openai"` is pigo's Chat Completions wire format, the one the
 // gateway serves. Without it pigo guesses a provider from the model id, and
 // magpie's ids (deepseek/deepseek-v4-pro, group/gpt) are not in that catalogue.
+//
+// `ua` is the User-Agent pigo sends ("pigo/<version>"); magpie uses it to
+// attribute the gateway's traffic to this agent.
 export const agent = {
   id: "pigo",
   name: "pigo",
@@ -18,6 +21,9 @@ export const agent = {
   bin: "pigo",
   config: "~/.config/pigo/config.toml", // toml
   model: "connections.magpie.model",
+  // pigo sends "pigo/<version>" as its User-Agent (provider.SetVersion in
+  // cmd/pigo/main.go), which is how magpie names it in the usage numbers.
+  ua: ["pigo"],
   notice: "pigo reads its config at start-up: start a new session to use magpie's model.",
 }
 

@@ -10,6 +10,8 @@ test("declares an agent magpie can wire", () => {
   // the model lives in the connection pigo selects, not at the top level,
   // because a named connection wins over the top-level keys.
   expect(agent.model).toBe("connections.magpie.model")
+  // magpie attributes the gateway's traffic to this agent by its User-Agent.
+  expect(agent.ua).toEqual(["pigo"])
 })
 
 test("connect points pigo's magpie connection at the gateway", () => {

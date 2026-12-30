@@ -1,6 +1,6 @@
 {
   "name": "magpie-pigo",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A magpie agent plugin for pigo: pick magpie's models for pigo from the Agents page.",
   "type": "module",
   "license": "MIT",
