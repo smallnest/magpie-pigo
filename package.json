@@ -1,0 +1,36 @@
+{
+  "name": "magpie-pigo",
+  "version": "0.1.0",
+  "description": "A magpie agent plugin for pigo: pick magpie's models for pigo from the Agents page.",
+  "type": "module",
+  "license": "MIT",
+  "author": "smallnest",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/smallnest/magpie-pigo.git"
+  },
+  "homepage": "https://github.com/smallnest/magpie-pigo#readme",
+  "keywords": [
+    "magpie-plugin",
+    "magpie",
+    "pigo",
+    "agent"
+  ],
+  "files": [
+    "pigo.agent.js",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "bun test"
+  },
+  "magpie": {
+    "agent": "./pigo.agent.js",
+    "name": "pigo",
+    "summary": {
+      "en": "Run pigo on any model magpie pools, and fail over when a quota runs out.",
+      "zh": "让 pigo 用上 magpie 汇集的任意模型，额度用完时自动切换到下一个。"
+    }
+  }
+}
